@@ -8,9 +8,9 @@
 <meta name="theme-color" content="#0d1d18">
 <meta property="og:title" content="Bash Lucent">
 <meta property="og:description" content="Software for African businesses and students: hosting, payment checks, security and a student network.">
-<meta property="og:image" content="img/logo.png">
-<link rel="icon" href="img/logo.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="img/logo.png">
+<meta property="og:image" content="img/logo-full.png">
+<link rel="icon" href="img/logo-180.png">
+<link rel="apple-touch-icon" href="img/logo-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600;100..125,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -179,6 +179,9 @@
   .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   .foot nav{all:unset;display:flex;flex-wrap:wrap;gap:16px}
   .foot a{text-decoration:none}
+  .foot-brand{display:flex;flex-direction:column;gap:12px}
+  .foot-logo{display:inline-block;background:#fff;border-radius:14px;padding:10px 16px;width:fit-content}
+  .foot-logo img{height:44px;width:auto}
   .foot a:hover{color:var(--ink)}
   .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);opacity:0;background:var(--gold);color:var(--on-gold);font-weight:600;font-size:15px;padding:11px 18px;border-radius:999px;transition:.3s;z-index:60;pointer-events:none}
   .toast.on{opacity:1;transform:translate(-50%,0)}
@@ -192,7 +195,7 @@
 <body>
 
 <nav id="nav"><div class="wrap nav">
-  <a class="logo" href="#top"><img src="img/logo.svg" alt="" width="36" height="36">Bash Lucent</a>
+  <a class="logo" href="#top"><img src="img/logo.png" alt="" width="36" height="36">Bash Lucent</a>
   <div class="links"><a href="#products">Products</a><a href="#competitions">Competitions</a><a href="#where">Where we are</a><a href="#founder">Founder</a><a href="#contact">Contact</a></div>
   <a class="btn ink small" href="#contact">Contact us</a>
 </div></nav>
@@ -232,7 +235,7 @@
         <circle class="pulse" r="5" fill="#9b85ff"><animateMotion dur="3s" begin="1.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#w-campus"/></animateMotion></circle>
         <circle class="pulse" r="5" fill="#4fd6a0"><animateMotion dur="2.8s" begin=".3s" repeatCount="indefinite"><mpath href="#w-shield"/></animateMotion></circle>
         <circle class="pulse" r="5" fill="#8b7dff"><animateMotion dur="2.4s" begin=".9s" repeatCount="indefinite"><mpath href="#w-obey"/></animateMotion></circle>
-        <g class="hub"><circle cx="220" cy="210" r="50"/><image href="img/logo.svg" x="184" y="174" width="72" height="72"/></g>
+        <g class="hub"><circle cx="220" cy="210" r="50"/><image href="img/logo.png" x="182" y="172" width="76" height="76"/></g>
         <g class="node" data-p="cloud" tabindex="0" role="button" aria-label="Bash Cloud, live" style="--k:#5b8cff"><rect x="30" y="34" width="160" height="62" rx="14"/><circle cx="52" cy="57" r="6"/><text x="66" y="62">Bash Cloud</text><text class="s" x="66" y="80">Hosting, live</text></g>
         <g class="node" data-p="kobo" tabindex="0" role="button" aria-label="ClearKobo, live" style="--k:#e8a93a"><rect x="250" y="34" width="160" height="62" rx="14"/><circle cx="272" cy="57" r="6"/><text x="286" y="62">ClearKobo</text><text class="s" x="286" y="80">Payments, live</text></g>
         <g class="node" data-p="campus" tabindex="0" role="button" aria-label="Naija Campus, live" style="--k:#9b85ff"><rect x="30" y="324" width="160" height="62" rx="14"/><circle cx="52" cy="347" r="6"/><text x="66" y="352">Naija Campus</text><text class="s" x="66" y="370">Students, live</text></g>
@@ -460,7 +463,7 @@
 </section>
 
 <footer><div class="wrap foot">
-  <span>© <span id="yr">2026</span> Bash Lucent</span>
+  <div class="foot-brand"><span class="foot-logo"><img src="img/logo-full.png" alt="Bash Lucent" width="1389" height="402"></span><span>© <span id="yr">2026</span> Bash Lucent</span></div>
   <nav aria-label="Products"><a href="https://bashcloud.io" target="_blank" rel="noopener">Bash Cloud</a><a href="https://clearkobo-production.up.railway.app" target="_blank" rel="noopener">ClearKobo</a><a href="https://naijacampus.org" target="_blank" rel="noopener">Naija Campus</a><a href="#p-shield" data-p="shield">Lucent Shield</a><a href="https://obeyme.apps.bashcloud.io" target="_blank" rel="noopener">ObeyMe</a><a href="mailto:info@bashcloud.io">info@bashcloud.io</a></nav>
 </div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
